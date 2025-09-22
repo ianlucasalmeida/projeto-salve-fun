@@ -1,0 +1,16 @@
+### RELATÓRIO COMPARATIVO: Dataset A vs Dataset B ###
+
+
+--- 1. ANÁLISE ESTRUTURAL ---
+
+Total de Colunas em Dataset A: 21
+Total de Colunas em Dataset B: 11
+
+Colunas em COMUM (0):
+Nenhuma
+
+Colunas APENAS em Dataset A (21):
+academic_pressure, academic_workload , academic_year, age, anxiety, average_sleep, campus_discrimination, cgpa, degree_level, degree_major, depression, financial_concerns, future_insecurity, gender, isolation, residential_status, social_relationships, sports_engagement, stress_relief_activities, study_satisfaction, university
+
+Colunas APENAS em Dataset B (11):
+Age, Choose your gender, Did you seek any specialist for a treatment?, Do you have Anxiety?, Do you have Depression?, Do you have Panic attack?, Marital status, Timestamp, What is your CGPA?, What is your course?, Your current year of Study
